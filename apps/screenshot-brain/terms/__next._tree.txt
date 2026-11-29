@@ -1,5 +1,5 @@
 :HL["/_next/static/chunks/36g8ai2-u0pu0.css","style"]
-:HL["/_next/static/chunks/0oe84h7z10pon.css","style"]
+:HL["/_next/static/chunks/14v3j5d6u-so9.css","style"]
 :HL["/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/70bc3e132a0a741e-s.p.3t6q91iet4nsy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/83afe278b6a6bb3c-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -7,4 +7,4 @@
 3:[["children",{"s":{"n":"kind","t":"d","k":"terms","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"screenshot-brain","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"apps","h":64,"c":"$Q2"}]]
-0:{"b":"8ravCVJJP4qKGLD8Gj2RO","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"bE5RhwGe0p7Sqpp_dIF7k","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
